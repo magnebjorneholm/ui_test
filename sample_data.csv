@@ -1,0 +1,16 @@
+kategori,produkt,värde,datum,status
+Elektronik,Laptop,12500,2024-01-15,Aktiv
+Elektronik,Telefon,8900,2024-01-16,Aktiv
+Möbler,Skrivbord,4500,2024-01-17,Aktiv
+Möbler,Stol,1200,2024-01-18,Inaktiv
+Elektronik,Surfplatta,5600,2024-01-19,Aktiv
+Böcker,Fackbok,299,2024-01-20,Aktiv
+Böcker,Roman,199,2024-01-21,Aktiv
+Elektronik,Hörlurar,1890,2024-01-22,Aktiv
+Möbler,Bokhylla,2300,2024-01-23,Aktiv
+Elektronik,Mus,450,2024-01-24,Inaktiv
+Elektronik,Tangentbord,890,2024-01-25,Aktiv
+Möbler,Lampa,650,2024-01-26,Aktiv
+Böcker,Kokbok,349,2024-01-27,Aktiv
+Elektronik,Skärm,6500,2024-01-28,Aktiv
+Möbler,Soffa,8900,2024-01-29,Aktiv

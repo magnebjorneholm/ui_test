@@ -1,0 +1,194 @@
+/* Sidans maxbredd och toppmarginal */
+.block-container {
+    max-width: 1400px;
+    padding-top: 5rem;
+    padding-bottom: 2rem;
+}
+
+/* Custom Topbar */
+.topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4rem;
+    background: linear-gradient(135deg, #711d13 0%, #3b5998 100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    z-index: 999;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.brand {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.topnav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.topnav a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    transition: all 0.2s;
+    font-weight: 500;
+}
+
+.topnav a:hover {
+    background: rgba(255,255,255,0.15);
+    color: white;
+}
+
+.topnav a.active {
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background: #f8fafc;
+    border-right: 1px solid #e5e7eb;
+}
+
+section[data-testid="stSidebar"] > div {
+    padding-top: 2rem;
+}
+
+/* KPI Cards */
+.kpi-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.kpi-label {
+    font-size: 0.875rem;
+    color: #64748b;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.kpi-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.25rem;
+}
+
+.kpi-delta {
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.kpi-delta.positive {
+    color: #10b981;
+}
+
+.kpi-delta.negative {
+    color: #ef4444;
+}
+
+/* Generic Card */
+.card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Section headers */
+.section-header {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+/* Metric styling (st.metric) */
+[data-testid="stMetric"] {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Dataframe/Table styling */
+.stDataFrame, .stTable {
+    border-radius: 10px !important;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+}
+
+.stTable tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+/* Button styling */
+.stButton > button {
+    border-radius: 8px !important;
+    border: 1px solid #e5e7eb !important;
+    padding: 0.5rem 1.5rem !important;
+    font-weight: 500 !important;
+    transition: all 0.2s !important;
+}
+
+.stButton > button:hover {
+    background: #f8fafc !important;
+    transform: translateY(-1px);
+}
+
+/* Tabs styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 0.5rem;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px 8px 0 0;
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+}
+
+/* Expander styling */
+.streamlit-expanderHeader {
+    background: #f8fafc;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Hide Streamlit branding */
+#MainMenu, footer, header {
+    visibility: hidden;
+}
+
+/* Input fields */
+.stTextInput > div > div > input,
+.stNumberInput > div > div > input,
+.stTextArea > div > div > textarea {
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+/* Selectbox/Multiselect */
+.stSelectbox > div > div,
+.stMultiselect > div > div {
+    border-radius: 8px;
+}
